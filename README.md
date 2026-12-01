@@ -14,12 +14,6 @@
 
 ***TL;DR:*** MemJev keeps a robot's visual history in a **fixed-size memory** and selects each subgoal in **one forward pass**: **57.3%** success on RoboMME, against 42.5% for MemER, at **158 ms** per decision.
 
-> [Jangho Park](https://jhq1234.github.io/), Beomsu Kim, [Gihyun Kwon†](https://sites.google.com/view/gihyunkwon), [Jong Chul Ye†](https://bispl-website.github.io/professor/)
->
-> KAIST AI, Amazon
->
-> † Co-corresponding authors
-
 
 ## News
 
