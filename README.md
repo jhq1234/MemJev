@@ -23,6 +23,4 @@
 
 ## Video
 
-A 75-second overview with narration. The player starts muted: click the speaker icon for sound.
-
 https://github.com/user-attachments/assets/298c1654-3a3d-409f-83e3-910c2e43d404
